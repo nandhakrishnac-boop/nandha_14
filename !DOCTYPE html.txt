@@ -84,12 +84,12 @@
 
     <main>
         <section id="home">
-            <h1>Welcome to My Static Page</h1>
+            <h1>Welcome to My Simple Page</h1>
             <p>This page is built with standard HTML5 and internal CSS. It loads fast and requires no backend server.</p>
         </section>
 
         <section id="about">
-            <h2>About This Project</h2>
+            <h2>About This was a Project</h2>
             <p>Static sites are ideal for portfolios, landing pages, and documentation where content stays consistent for every visitor.</p>
         </section>
 
